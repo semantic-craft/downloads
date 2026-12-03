@@ -1,0 +1,56 @@
+{
+  "artifacts": {
+    "app": {
+      "base": "outputRoot",
+      "path": "Build/Products/Release/Owltype.app",
+      "sha256": "076cf92608f0ec978e89de76f43312067e05446666cd842bb6451b387821d77b",
+      "state": "stapled"
+    },
+    "dmg": {
+      "base": "repository",
+      "path": "package/Owltype-2.5.8.dmg",
+      "sha256": "beaae3a6faf300abc1e649909fbf2a3d59fb167ced311b7595a0e444d84a7ccc",
+      "state": "stapled"
+    },
+    "installer-pkg": {
+      "base": "repository",
+      "path": "package/Owltype.pkg",
+      "sha256": "94d10172e99c14e5672406d36cc52229e8436715ec9f40455cf11af9508e7b67",
+      "state": "stapled"
+    },
+    "update-pkg": {
+      "base": "repository",
+      "path": "package/Owltype-update.pkg",
+      "sha256": "915da00b7a61eba615e5ecdf6ca86c33838ff4e6dd516fdaa73f3ad2a73b91b2",
+      "state": "stapled"
+    }
+  },
+  "buildAppSha256": "33814be3d4265eaea3a7326154234f3086908fe1f9fd535a217778dad5bafdb0",
+  "buildVersion": "2.5.8",
+  "cohortId": "41d1c4dd01742bd527018c5aa9548203af51bb71d0660ae64501caf71ceae34e",
+  "inventorySha256": "db482633bc260e8c90b1fdc508ebaa34cb3e5fcdcf1827265b15b6a6e477b089",
+  "outputRootSha256": "3e16846625b16b3f21ccc11e30a00518233d29f303642ad323951ba0320844c9",
+  "outputs": {
+    "appcast": {
+      "base": "repository",
+      "path": "package/appcast.xml",
+      "sha256": "77402c39aff7ffba803c081b0fb4ad2392a5c6fa9db4cb49285b7619b9d19744"
+    },
+    "source-archive": {
+      "base": "outputRoot",
+      "path": "release/Owltype-macOS-2.5.8-source.tar.gz",
+      "sha256": "b410d7c5e9b07d16152fa17d7ade47a3d3f6d8e094f5fd0135b3fab1f3fab84c"
+    }
+  },
+  "revision": "0327ede77a9866ce9a40e5ecdd70a9fe272411f9",
+  "schemaVersion": 4,
+  "seedSha256": "a1690cdad5f600c2a9ae98acb9b519eb9831392b4fd0560071b9bfab143fdc3b",
+  "sourceSha256": "878d9cff2465e1b0de394bfdcd11a5fc40b09f78e14bb478a61b88dbbba6928e",
+  "sparkleFeedMode": "successor",
+  "sparkleSigningPublicKey": "AyX1IlXNOqRparvq+MKIsNOPRdq8qoB+nZH6JavAlQM=",
+  "status": "complete",
+  "submodules": {
+    "Sparkle": "41847a58cdef7506b257591fcca6f9495df591d4"
+  },
+  "version": "2.5.8"
+}
