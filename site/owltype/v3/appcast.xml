@@ -8,20 +8,20 @@
     <description>法墨输入法 Appcast：Sparkle 自动下载签名+公证的 Owltype-update.pkg，并在 macOS 授权后安装（无需注销）。</description>
     <language>zh</language>
     <item>
-      <title>Owltype 2.5.10</title>
-      <sparkle:version>2.5.10</sparkle:version>
-      <sparkle:shortVersionString>2.5.10</sparkle:shortVersionString>
-      <owl:releaseCohort>a1cb7a3aa249dcb7e01fc8eec863c2bdcf88a1a41430b475b243e6c7e9b7d721</owl:releaseCohort>
-      <owl:updatePackageSha256>a0d4f82ad97a612681efc7dc00b62cd47ca725c748798c70f29f71e1c844a845</owl:updatePackageSha256>
+      <title>Owltype 2.5.11</title>
+      <sparkle:version>2.5.11</sparkle:version>
+      <sparkle:shortVersionString>2.5.11</sparkle:shortVersionString>
+      <owl:releaseCohort>bbd199370f8c304fa5f8b79a236ccdc8ab59d052c9e02030e52a6ad98f7c0c85</owl:releaseCohort>
+      <owl:updatePackageSha256>e32954504fba32d58f45b31b0e19cfcc319c0ae0ef9ea9550fccb5a3fa5856fd</owl:updatePackageSha256>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <pubDate>Sun, 06 Dec 2026 17:46:08 +0800</pubDate>
+      <pubDate>Mon, 07 Dec 2026 01:25:48 +0800</pubDate>
       <sparkle:releaseNotesLink>https://responsay.com/owltype/</sparkle:releaseNotesLink>
-      <enclosure url="https://downloads.responsay.com/owltype/releases/2.5.10/Owltype-update.pkg"
-                 sparkle:version="2.5.10"
-                 sparkle:shortVersionString="2.5.10"
+      <enclosure url="https://downloads.responsay.com/owltype/releases/2.5.11/Owltype-update.pkg"
+                 sparkle:version="2.5.11"
+                 sparkle:shortVersionString="2.5.11"
                  sparkle:installationType="package"
-                 sparkle:edSignature="7w+zC0iIihfYq/5yR8cE6wsjSaAa56r+TTYis7qlwjr+XhtIT6RIoy6niY2Dr4CIOOB68ebKt3q+bKxpv657Ag=="
-                 length="161551157"
+                 sparkle:edSignature="g2t/mvhhya7FB9mvmYoRG9iYsKK4JFUKcvZMM9NH4mLaACyFJLhKa0oUMDKXfBqZDlIn8jXQ4Wmj2tKwLDFYBg=="
+                 length="161564462"
                  type="application/octet-stream"/>
     </item>
   </channel>

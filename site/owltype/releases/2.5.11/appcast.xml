@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"
+     xmlns:owl="https://responsay.com/owltype/release-cohort">
+  <channel>
+    <title>法墨输入法更新频道</title>
+    <link>https://responsay.com/owltype/</link>
+    <description>法墨输入法 Appcast：Sparkle 自动下载签名+公证的 Owltype-update.pkg，并在 macOS 授权后安装（无需注销）。</description>
+    <language>zh</language>
+    <item>
+      <title>Owltype 2.5.11</title>
+      <sparkle:version>2.5.11</sparkle:version>
+      <sparkle:shortVersionString>2.5.11</sparkle:shortVersionString>
+      <owl:releaseCohort>bbd199370f8c304fa5f8b79a236ccdc8ab59d052c9e02030e52a6ad98f7c0c85</owl:releaseCohort>
+      <owl:updatePackageSha256>e32954504fba32d58f45b31b0e19cfcc319c0ae0ef9ea9550fccb5a3fa5856fd</owl:updatePackageSha256>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <pubDate>Mon, 07 Dec 2026 01:25:48 +0800</pubDate>
+      <sparkle:releaseNotesLink>https://responsay.com/owltype/</sparkle:releaseNotesLink>
+      <enclosure url="https://downloads.responsay.com/owltype/releases/2.5.11/Owltype-update.pkg"
+                 sparkle:version="2.5.11"
+                 sparkle:shortVersionString="2.5.11"
+                 sparkle:installationType="package"
+                 sparkle:edSignature="g2t/mvhhya7FB9mvmYoRG9iYsKK4JFUKcvZMM9NH4mLaACyFJLhKa0oUMDKXfBqZDlIn8jXQ4Wmj2tKwLDFYBg=="
+                 length="161564462"
+                 type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
