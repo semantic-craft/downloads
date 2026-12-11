@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "product": "responsay-android",
   "channel": "stable",
-  "versionCode": 10,
-  "versionName": "0.8.1",
+  "versionCode": 11,
+  "versionName": "0.8.2",
   "minSdk": 28,
-  "publishedAt": "2026-12-11T12:47:13Z",
+  "publishedAt": "2026-12-11T14:52:33Z",
   "mandatory": false,
-  "releaseNotes": "• 应用内自动更新新增阿里云 OSS 直连域名白名单（ime.xwzhang.com / dl.xwzhang.com），后续更新更稳定快速",
-  "releaseNotesEn": "• Allowlist Aliyun OSS delivery domains (ime.xwzhang.com / dl.xwzhang.com) for faster, more reliable in-app updates",
+  "releaseNotes": "• 修复打字模式麦克风（长按空格与底行麦克风键）被残留的「语音改写 / AI 指令」模式劫持并误报「请先选中需要改写的文字」的问题\n• 语音面板与打字布局菜单新增「收起键盘」入口\n• 默认关闭顶部独立数字行以加大字母键高（仍可在快捷工具或设置中随时开启）",
+  "releaseNotesEn": "• Fix typing microphone (spacebar long press and bottom mic key) getting stuck in selection rewrite mode and showing missing-selection errors\n• Add dismiss keyboard entries to the voice toolbar and typing layout menu\n• Default the top number row off for taller letter keys (still toggleable in Quick Tools or Settings)",
   "apk": {
-    "url": "https://responsay.com/android/releases/v0.8.1/Responsay-android-v0.8.1.apk",
-    "sha256": "2215f925ffb07588590fc0db0b63c1341521f2d6e96636666451f7a325b6062b",
+    "url": "https://responsay.com/android/releases/v0.8.2/Responsay-android-v0.8.2.apk",
+    "sha256": "4af5405aed114f722752e24b56452a6acf2bc1d3216261346c2b5ff0aeac3512",
     "sizeBytes": 189957994
   },
   "abiApks": {}
