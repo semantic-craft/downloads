@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "product": "responsay-android",
   "channel": "stable",
-  "versionCode": 9,
-  "versionName": "0.8.0",
+  "versionCode": 10,
+  "versionName": "0.8.1",
   "minSdk": 28,
-  "publishedAt": "2026-12-11T09:56:41Z",
+  "publishedAt": "2026-12-11T12:47:13Z",
   "mandatory": false,
-  "releaseNotes": "• 首屏升级为 10 位纯数字开通码与 6 位远程零打字审批，免扫码免密码\n• 桌面应用名本地化为「法言输入法」，套餐统一脱敏展示为 SVIPA / SVIPB\n• 移除切屏自动读剪贴板隐私提示，修复重复点击激活链接误报",
-  "releaseNotesEn": "• Upgraded onboarding to 10-digit numeric activation code and 6-digit Quick Connect\n• Localized launcher name to 法言输入法 and standardized discreet SVIPA / SVIPB tier display\n• Removed background clipboard privacy toast and fixed repeat-activation idempotency",
+  "releaseNotes": "• 应用内自动更新新增阿里云 OSS 直连域名白名单（ime.xwzhang.com / dl.xwzhang.com），后续更新更稳定快速",
+  "releaseNotesEn": "• Allowlist Aliyun OSS delivery domains (ime.xwzhang.com / dl.xwzhang.com) for faster, more reliable in-app updates",
   "apk": {
-    "url": "https://responsay.com/android/releases/v0.8.0/Responsay-android-v0.8.0.apk",
-    "sha256": "01962a13d3f1bbd146e8bcca2667ca64be1dc1f630e13931fc4359c17cb8ee5e",
+    "url": "https://responsay.com/android/releases/v0.8.1/Responsay-android-v0.8.1.apk",
+    "sha256": "2215f925ffb07588590fc0db0b63c1341521f2d6e96636666451f7a325b6062b",
     "sizeBytes": 189957994
   },
   "abiApks": {}
