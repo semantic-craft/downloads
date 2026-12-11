@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "product": "responsay-android",
   "channel": "stable",
-  "versionCode": 8,
-  "versionName": "0.7.0",
+  "versionCode": 9,
+  "versionName": "0.8.0",
   "minSdk": 28,
-  "publishedAt": "2026-12-11T07:27:17Z",
+  "publishedAt": "2026-12-11T09:56:41Z",
   "mandatory": false,
-  "releaseNotes": "• 语音面板更精简：移除语音工具栏右上角多余语音键与重复模式胶囊，并将“帮我写”更名为“AI 指令”\n• 快捷符号换新：将语音面板快捷标点升级为语音难打符号（默认 @，长按更多符号），支持 RTL 与 TalkBack 无障碍\n• 识别与云语音升级：离线 SenseVoice 锁定 2024-07-17 模型，对齐 3 档含“无限畅用”云语音契约，接入隐私保护的光标前上下文提升识别准确率",
-  "releaseNotesEn": "• Streamlined voice panel: removed redundant top-right voice button and duplicate mode pill, and renamed Compose mode to AI 指令\n• Upgraded quick symbols: replaced quick punctuation with voice-hard symbols defaulting to @, with RTL and TalkBack accessibility support\n• ASR & cloud improvements: pinned SenseVoice Int8 to 2024-07-17, aligned 3-tier unlimited cloud contract, and wired privacy-gated pre-cursor ASR context",
+  "releaseNotes": "• 首屏升级为 10 位纯数字开通码与 6 位远程零打字审批，免扫码免密码\n• 桌面应用名本地化为「法言输入法」，套餐统一脱敏展示为 SVIPA / SVIPB\n• 移除切屏自动读剪贴板隐私提示，修复重复点击激活链接误报",
+  "releaseNotesEn": "• Upgraded onboarding to 10-digit numeric activation code and 6-digit Quick Connect\n• Localized launcher name to 法言输入法 and standardized discreet SVIPA / SVIPB tier display\n• Removed background clipboard privacy toast and fixed repeat-activation idempotency",
   "apk": {
-    "url": "https://responsay.com/android/releases/v0.7.0/Responsay-android-v0.7.0.apk",
-    "sha256": "9f5847e2d369aee9136a8ce299b92c9545026802d8df2c74835600f42e6a26c0",
-    "sizeBytes": 189842650
+    "url": "https://responsay.com/android/releases/v0.8.0/Responsay-android-v0.8.0.apk",
+    "sha256": "01962a13d3f1bbd146e8bcca2667ca64be1dc1f630e13931fc4359c17cb8ee5e",
+    "sizeBytes": 189957994
   },
   "abiApks": {}
 }
