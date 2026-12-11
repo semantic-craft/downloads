@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "product": "responsay-android",
+  "channel": "stable",
+  "versionCode": 6,
+  "versionName": "0.6.0",
+  "minSdk": 28,
+  "publishedAt": "2026-12-11T01:15:52Z",
+  "mandatory": false,
+  "releaseNotes": "• 零 API Key 法言专属云语音与云端 AI 整理/翻译/帮我写（qwen3.8-flash），支持微信邀请码一键提取、扫码与零权限相册识码\n• 4 步适老语音朗读引导、大字舒适模式与零术语标准设置，专业模式完整保留 5 引擎与 BYOK 密钥\n• 双端对齐内置提示词与数值自纠错守卫，修复弱网超时挂起与老 BYOK 升级体验",
+  "releaseNotesEn": "• Zero-API-key Responsay Cloud voice & qwen3.8-flash AI organize/translate/compose with WeChat invite paste, CameraX+ZXing QR scan, and zero-permission photo-picker QR decode\n• 4-step TTS-guided senior onboarding, Senior Comfort scaling, and zero-jargon Standard settings (all 5 BYOK engines preserved in Pro mode)\n• Shared cross-platform built-in prompts, numeric self-correction guard, and OkHttp callTimeout / BYOK upgrade reliability fixes",
+  "apk": {
+    "url": "https://responsay.com/android/releases/v0.6.0/Responsay-android-v0.6.0.apk",
+    "sha256": "57fd4b68597a0fbc1f1f7b35a05720a41720a4059d61f0377f466ef7817548ce",
+    "sizeBytes": 112723331
+  },
+  "abiApks": {}
+}
