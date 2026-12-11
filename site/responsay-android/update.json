@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "product": "responsay-android",
   "channel": "stable",
-  "versionCode": 7,
-  "versionName": "0.6.1",
+  "versionCode": 8,
+  "versionName": "0.7.0",
   "minSdk": 28,
-  "publishedAt": "2026-12-11T01:42:39Z",
+  "publishedAt": "2026-12-11T07:27:17Z",
   "mandatory": false,
-  "releaseNotes": "• 正式签名 Release APK 内置完整中英文离线打字词库与 ONNX 重排模型（dict-v2.1.19），下载即用无需 adb 导入\n• 零 API Key 法言专属云语音与 qwen3.8-flash 云端 AI 整理/翻译/帮我写，支持微信邀请码一键提取、扫码与零权限相册识码\n• 4 步适老引导、大字舒适模式与零术语标准设置，专业模式完整保留 5 引擎与 BYOK 密钥",
-  "releaseNotesEn": "• Bundles complete offline Chinese/English mmap lexicon and ONNX reranker (dict-v2.1.19) directly inside the signed release APK for zero-setup typing out of the box\n• Zero-API-key Responsay Cloud voice & qwen3.8-flash AI organize/translate/compose with WeChat invite paste, CameraX+ZXing QR scan, and photo-picker QR decode\n• 4-step senior onboarding, Senior Comfort mode, and zero-jargon Standard settings (all 5 BYOK engines preserved in Pro mode)",
+  "releaseNotes": "• 语音面板更精简：移除语音工具栏右上角多余语音键与重复模式胶囊，并将“帮我写”更名为“AI 指令”\n• 快捷符号换新：将语音面板快捷标点升级为语音难打符号（默认 @，长按更多符号），支持 RTL 与 TalkBack 无障碍\n• 识别与云语音升级：离线 SenseVoice 锁定 2024-07-17 模型，对齐 3 档含“无限畅用”云语音契约，接入隐私保护的光标前上下文提升识别准确率",
+  "releaseNotesEn": "• Streamlined voice panel: removed redundant top-right voice button and duplicate mode pill, and renamed Compose mode to AI 指令\n• Upgraded quick symbols: replaced quick punctuation with voice-hard symbols defaulting to @, with RTL and TalkBack accessibility support\n• ASR & cloud improvements: pinned SenseVoice Int8 to 2024-07-17, aligned 3-tier unlimited cloud contract, and wired privacy-gated pre-cursor ASR context",
   "apk": {
-    "url": "https://responsay.com/android/releases/v0.6.1/Responsay-android-v0.6.1.apk",
-    "sha256": "af2cd23628102cc44a36fad013997ad22f88caa2555cf394b302cdca2451e2c6",
-    "sizeBytes": 189826266
+    "url": "https://responsay.com/android/releases/v0.7.0/Responsay-android-v0.7.0.apk",
+    "sha256": "9f5847e2d369aee9136a8ce299b92c9545026802d8df2c74835600f42e6a26c0",
+    "sizeBytes": 189842650
   },
   "abiApks": {}
 }
