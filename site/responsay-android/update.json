@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "product": "responsay-android",
   "channel": "stable",
-  "versionCode": 11,
-  "versionName": "0.8.2",
+  "versionCode": 12,
+  "versionName": "0.8.3",
   "minSdk": 28,
-  "publishedAt": "2026-12-11T14:52:33Z",
+  "publishedAt": "2026-12-11T16:34:06Z",
   "mandatory": false,
-  "releaseNotes": "• 修复打字模式麦克风（长按空格与底行麦克风键）被残留的「语音改写 / AI 指令」模式劫持并误报「请先选中需要改写的文字」的问题\n• 语音面板与打字布局菜单新增「收起键盘」入口\n• 默认关闭顶部独立数字行以加大字母键高（仍可在快捷工具或设置中随时开启）",
-  "releaseNotesEn": "• Fix typing microphone (spacebar long press and bottom mic key) getting stuck in selection rewrite mode and showing missing-selection errors\n• Add dismiss keyboard entries to the voice toolbar and typing layout menu\n• Default the top number row off for taller letter keys (still toggleable in Quick Tools or Settings)",
+  "releaseNotes": "• 折叠屏与大屏底行移除易误触的小地球切换键，左翼空格加宽 50%、平板空格加宽 23%，彻底杜绝键盘内误切三星键盘\n• 折叠屏/大屏底部新增 16dp 防误触缓冲隔离带，避免点右下角按键时误碰系统导航栏小键盘图标\n• 精简输入法子类型为单条「法言输入法」，三星机型首页新增一键「保持后台常驻 · 隐藏底部小键盘图标」防切回卡片与 1 秒切回提示",
+  "releaseNotesEn": "• Remove the bottom-row Globe key on unfolded/tablet layouts (widening split left space by 50% and tablet space by 23%) to eliminate accidental IME switches\n• Add a 16dp bottom safety moat on unfolded/tablet layouts above Samsung One UI navigation bar\n• Simplify IME registration to a single subtype and add a 1-tap Samsung keep-alive & anti-switch card with 1-second switch-back recovery",
   "apk": {
-    "url": "https://responsay.com/android/releases/v0.8.2/Responsay-android-v0.8.2.apk",
-    "sha256": "4af5405aed114f722752e24b56452a6acf2bc1d3216261346c2b5ff0aeac3512",
-    "sizeBytes": 189957994
+    "url": "https://responsay.com/android/releases/v0.8.3/Responsay-android-v0.8.3.apk",
+    "sha256": "a5dedfbc79e6acd5ecdc1ce5dbecb08d25ee53882a6721981c36de8899d4231f",
+    "sizeBytes": 189990354
   },
   "abiApks": {}
 }
