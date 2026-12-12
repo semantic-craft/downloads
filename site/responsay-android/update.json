@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "product": "responsay-android",
   "channel": "stable",
-  "versionCode": 13,
-  "versionName": "0.9.0",
+  "versionCode": 14,
+  "versionName": "0.9.1",
   "minSdk": 28,
-  "publishedAt": "2026-12-12T09:26:16Z",
+  "publishedAt": "2026-12-12T09:49:16Z",
   "mandatory": false,
-  "releaseNotes": "• 从 iPhone 复制文字或验证码后，可以在法言键盘上一键填入。首次配对请在同一 Wi-Fi 下扫码。\n• 开启跨网络粘贴后，手机和 Mac 可以互发加密文字。验证码需要单独允许，60 秒后失效。\n• 两种键盘面板都支持系统自动填充建议，改进密码输入框隐私保护、键盘切换和回车键操作。",
-  "releaseNotesEn": "• Insert text or a verification code sent from your paired iPhone in one tap. Pair on the same Wi-Fi network.\n• Enable encrypted cross-network paste to exchange text with a phone or Mac. Codes require separate permission and expire in 60 seconds.\n• Both keyboard panels support inline autofill. This release improves private-field handling, keyboard switching and editor actions.",
+  "releaseNotes": "• 新增自动更新。在首页「软件更新」开启「自动下载并安装更新」，以后发现新版就会在应用内下载，收起键盘且语音空闲后安装。\n• 此功能默认关闭，开启后可能使用移动数据。首次安装请按系统提示授权，部分设备仍需确认。取消下载后可手动重试。",
+  "releaseNotesEn": "• Turn on automatic downloads and installation under Software updates on the Home tab. Responsay downloads new versions in the app and waits until the keyboard is hidden and voice input is idle before installing.\n• This feature is off by default and may use mobile data. Follow the system prompt to allow installation. Some devices may still ask for confirmation. You can retry a canceled download manually.",
   "apk": {
-    "url": "https://ime.xwzhang.com/v1/downloads/android/releases/v0.9.0/Responsay-android-v0.9.0.apk",
-    "sha256": "6a56fb0eab40047309bfa3e82d3076e0eb950f26124dd412a0fc927a8a3b31f1",
-    "sizeBytes": 190137950
+    "url": "https://ime.xwzhang.com/v1/downloads/android/releases/v0.9.1/Responsay-android-v0.9.1.apk",
+    "sha256": "226e5a5897fca69c74ed8752ff757989f7673d7ae93c45a5d85777100cc229d6",
+    "sizeBytes": 190170786
   },
   "abiApks": {}
 }
