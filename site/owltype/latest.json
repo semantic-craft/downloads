@@ -3,54 +3,54 @@
     "app": {
       "base": "outputRoot",
       "path": "Build/Products/Release/Owltype.app",
-      "sha256": "1a2fdb17e3b3b179cfc7b5ee99657bef66372d1cc0c90314b09a9014e8f43e5f",
+      "sha256": "7c9366f4b39a7ddbf02e4bebbd373bb72d6ea14a39b0777473a0de4bad6dd152",
       "state": "stapled"
     },
     "dmg": {
       "base": "repository",
-      "path": "package/Owltype-2.5.12.dmg",
-      "sha256": "f42786a815b8c8f99af92e9752fe3f4eda2ea7fb0d58f17319dacb2bb4b8396b",
+      "path": "package/Owltype-2.5.13.dmg",
+      "sha256": "d4f83cd99834071a5cc2b2806407b0128b98e5c085757365054ee801ea690982",
       "state": "stapled"
     },
     "installer-pkg": {
       "base": "repository",
       "path": "package/Owltype.pkg",
-      "sha256": "b085bfd756fd0b59eaf5a839987a4a31035f59ce79b5e39402feddbf221db789",
+      "sha256": "6f61c440aed1855901a88528d2a2ff8584df9bd563bfca230def06b663b4c0ce",
       "state": "stapled"
     },
     "update-pkg": {
       "base": "repository",
       "path": "package/Owltype-update.pkg",
-      "sha256": "50b12f19eeed2d532f18d85a400580d24c37f4ff13530b1c447f6d7e3f99423d",
+      "sha256": "cc3d1620330450f3ae345cc8e70e99feaa5d0408098a447a530f96297c6fbec9",
       "state": "stapled"
     }
   },
-  "buildAppSha256": "e80f8afee9a199c3a293bcdd6056e18d5e48a5412f61c018281dc3db84791f9f",
-  "buildVersion": "2.5.12",
-  "cohortId": "eaf50de85ed20dc2db1c64ec52bae30370f8119bce7c1e6b2452e878be1f00dd",
-  "inventorySha256": "3ec0395254233f04325fb1593a9248cb2d381f5ea6d79ebe8661c6b720ca7191",
-  "outputRootSha256": "a970fed3198fc0f6dfc9da9617f751038b7f11ed537d65a4a7a7147f11ce6eed",
+  "buildAppSha256": "f6be5a13245e31be676ecfc9e6cc8d1de4e3570385713595815c8acdd52221ff",
+  "buildVersion": "2.5.13",
+  "cohortId": "6bb5f2d8300bf291a14fb19d9bf5666998cd498fdf27d7388fa68056b7cecf10",
+  "inventorySha256": "9c803d22c98d41f8e5d06886f84548cd4ac9c9c7e6c7f7dfdcdece7fdd6d7dab",
+  "outputRootSha256": "33b8d002cd181e8966b7fc535fa35d9229defbc9e4a56f74971572a35f4d7636",
   "outputs": {
     "appcast": {
       "base": "repository",
       "path": "package/appcast.xml",
-      "sha256": "e60ccdd4a537bc9963883db6118c79cd9d99ef92dc9c464f2295e608e6872ad6"
+      "sha256": "968bacd01756b496675ed6c1a208b41c3eb6eebf8618f876216f1f0fdf2992fb"
     },
     "source-archive": {
       "base": "outputRoot",
-      "path": "release/Owltype-macOS-2.5.12-source.tar.gz",
-      "sha256": "7205ae550924af64f5f847ba75ed5d454800f704a8006a8eff40ef99e5c41af7"
+      "path": "release/Owltype-macOS-2.5.13-source.tar.gz",
+      "sha256": "047c5a307d7c19c004082f34aa5c0d8dc2b70232f2222798ff9eb3a241675493"
     }
   },
-  "revision": "6f54aedd648cc3570cd869badaa49b9d6a642ce8",
+  "revision": "450c5fcc4b6b5c9db12ac281ad93dc1e83a17340",
   "schemaVersion": 4,
-  "seedSha256": "a1690cdad5f600c2a9ae98acb9b519eb9831392b4fd0560071b9bfab143fdc3b",
-  "sourceSha256": "24c0d3947d24b67470e30fd6502b4c7aeb3ee56b9a7ddd4e67725e81b0c3bfd1",
+  "seedSha256": "0b373d2dc69ec605ee9c88722e433867f5b65e2c9e4a67c550ff211d33f69e1b",
+  "sourceSha256": "284c1c3b50821c58941377ec243960f769883fc565b4d996cd2480beb1f45317",
   "sparkleFeedMode": "successor",
   "sparkleSigningPublicKey": "AyX1IlXNOqRparvq+MKIsNOPRdq8qoB+nZH6JavAlQM=",
   "status": "complete",
   "submodules": {
     "Sparkle": "41847a58cdef7506b257591fcca6f9495df591d4"
   },
-  "version": "2.5.12"
+  "version": "2.5.13"
 }
