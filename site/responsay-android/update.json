@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "product": "responsay-android",
   "channel": "stable",
-  "versionCode": 12,
-  "versionName": "0.8.3",
+  "versionCode": 13,
+  "versionName": "0.9.0",
   "minSdk": 28,
-  "publishedAt": "2026-12-11T16:34:06Z",
+  "publishedAt": "2026-12-12T09:26:16Z",
   "mandatory": false,
-  "releaseNotes": "• 折叠屏与大屏底行移除易误触的小地球切换键，左翼空格加宽 50%、平板空格加宽 23%，彻底杜绝键盘内误切三星键盘\n• 折叠屏/大屏底部新增 16dp 防误触缓冲隔离带，避免点右下角按键时误碰系统导航栏小键盘图标\n• 精简输入法子类型为单条「法言输入法」，三星机型首页新增一键「保持后台常驻 · 隐藏底部小键盘图标」防切回卡片与 1 秒切回提示",
-  "releaseNotesEn": "• Remove the bottom-row Globe key on unfolded/tablet layouts (widening split left space by 50% and tablet space by 23%) to eliminate accidental IME switches\n• Add a 16dp bottom safety moat on unfolded/tablet layouts above Samsung One UI navigation bar\n• Simplify IME registration to a single subtype and add a 1-tap Samsung keep-alive & anti-switch card with 1-second switch-back recovery",
+  "releaseNotes": "• 从 iPhone 复制文字或验证码后，可以在法言键盘上一键填入。首次配对请在同一 Wi-Fi 下扫码。\n• 开启跨网络粘贴后，手机和 Mac 可以互发加密文字。验证码需要单独允许，60 秒后失效。\n• 两种键盘面板都支持系统自动填充建议，改进密码输入框隐私保护、键盘切换和回车键操作。",
+  "releaseNotesEn": "• Insert text or a verification code sent from your paired iPhone in one tap. Pair on the same Wi-Fi network.\n• Enable encrypted cross-network paste to exchange text with a phone or Mac. Codes require separate permission and expire in 60 seconds.\n• Both keyboard panels support inline autofill. This release improves private-field handling, keyboard switching and editor actions.",
   "apk": {
-    "url": "https://responsay.com/android/releases/v0.8.3/Responsay-android-v0.8.3.apk",
-    "sha256": "a5dedfbc79e6acd5ecdc1ce5dbecb08d25ee53882a6721981c36de8899d4231f",
-    "sizeBytes": 189990354
+    "url": "https://ime.xwzhang.com/v1/downloads/android/releases/v0.9.0/Responsay-android-v0.9.0.apk",
+    "sha256": "6a56fb0eab40047309bfa3e82d3076e0eb950f26124dd412a0fc927a8a3b31f1",
+    "sizeBytes": 190137950
   },
   "abiApks": {}
 }
