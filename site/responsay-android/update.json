@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "product": "responsay-android",
   "channel": "stable",
-  "versionCode": 14,
-  "versionName": "0.9.1",
+  "versionCode": 15,
+  "versionName": "0.10.0",
   "minSdk": 28,
-  "publishedAt": "2026-12-12T09:49:16Z",
+  "publishedAt": "2026-12-12T11:00:36Z",
   "mandatory": false,
-  "releaseNotes": "• 新增自动更新。在首页「软件更新」开启「自动下载并安装更新」，以后发现新版就会在应用内下载，收起键盘且语音空闲后安装。\n• 此功能默认关闭，开启后可能使用移动数据。首次安装请按系统提示授权，部分设备仍需确认。取消下载后可手动重试。",
-  "releaseNotesEn": "• Turn on automatic downloads and installation under Software updates on the Home tab. Responsay downloads new versions in the app and waits until the keyboard is hidden and voice input is idle before installing.\n• This feature is off by default and may use mobile data. Follow the system prompt to allow installation. Some devices may still ask for confirmation. You can retry a canceled download manually.",
+  "releaseNotes": "• 桌面上找「法言输入法」和酒红底的白猫头鹰。原来显示为 Responsay 的应用也用这个名字。打字时看空格键上的「法言」，说话时看语音区的状态提示。\n• 切错键盘时，长按桌面的法言图标，点「切回法言」，在系统列表选「法言 · 语音与拼音」。三星用户还可以在应用里查看切换指南。\n• 折叠屏展开或手机旋转后，在同一输入框里可以接着拼。分区键盘中央显示首选词，两边空格都能选词，拼音未选完时长按空格也不会误开语音。",
+  "releaseNotesEn": "• Look for the white owl on burgundy. The launcher label is now “法言输入法”, including on devices that showed “Responsay”. The space bar and voice panel now identify the active keyboard.\n• Switched keyboards by accident? Long-press the app icon, tap “切回法言” and choose “法言 · 语音与拼音” in the system picker. Samsung users can also open the switching guide in the app.\n• Keep composing Pinyin in the same field as you unfold or rotate. On the split keyboard the top candidate appears in the middle. Either space bar selects it, even on a long press, without starting voice input.",
   "apk": {
-    "url": "https://ime.xwzhang.com/v1/downloads/android/releases/v0.9.1/Responsay-android-v0.9.1.apk",
-    "sha256": "226e5a5897fca69c74ed8752ff757989f7673d7ae93c45a5d85777100cc229d6",
-    "sizeBytes": 190170786
+    "url": "https://responsay.com/android/releases/v0.10.0/Responsay-android-v0.10.0.apk",
+    "sha256": "4553503b613f250fe551f6abb8937139a15420255dab3eb4fac9b3fe61f17e21",
+    "sizeBytes": 190271363
   },
   "abiApks": {}
 }
