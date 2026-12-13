@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "product": "responsay-android",
   "channel": "stable",
-  "versionCode": 17,
-  "versionName": "0.12.0",
+  "versionCode": 18,
+  "versionName": "0.13.0",
   "minSdk": 28,
-  "publishedAt": "2026-12-13T01:32:46Z",
+  "publishedAt": "2026-12-13T23:21:41Z",
   "mandatory": false,
-  "releaseNotes": "• 话已想好，选「原样转写」，保留语音识别给出的顺序和标点。\n• 边想边说，选「AI 整理」。中途说到别的事，后来又补了条件，AI 会把同一件事的内容放到一起。\n• 想用英语发消息，选「地道英文」。用你习惯的语言说，千问会按同一场合下自然的美式英语来写。\n• 法言云语音和自填千问密钥现在使用相同的整理和英文提示。使用个人密钥时，需要打开「用千问密钥整理和翻译」，文字处理由千问另行计费。发送前请核对时间、金额和分工。",
-  "releaseNotesEn": "• Transcribe when you already know how to say it. Keep the word order and punctuation from speech recognition.\n• Organize with AI while you think out loud. If you switch topics and come back to add a condition, AI brings those details together.\n• For natural American English, speak in the language you’re comfortable with. Qwen writes the message as an American would say it in the same situation.\n• Managed cloud and personal Qwen keys now use the same editing and English prompts. Using your speech key for editing and translation is opt-in. Qwen bills separately for text processing. Check dates, amounts and responsibilities before sending.",
+  "releaseNotes": "• 核心语音提示词已与 macOS、iOS 端统一，覆盖原样转写、AI 整理、地道翻译、语音写作与选文改写。\n• 新增豆包 2.1 Lite（doubao-seed-2-1-lite-260915）文字模型预设，与千问 Flash（qwen3.8-flash）共享同一套流式纯文本输出规则。\n• 所有核心语音模式默认开启语义顺滑，减少口语填充词与重复停顿，可在设置中手动关闭。\n• 移除冗余的内容拦截与二次改写门禁，降低出字延迟。发送前仍请核对人名、时间、金额与分工。",
+  "releaseNotesEn": "• Unified core voice prompts with macOS and iOS across Transcribe, AI Organize, Idiomatic Translation, Voice Writing, and Selection Rewrite.\n• Added the Doubao Seed 2.1 Lite (doubao-seed-2-1-lite-260915) preset alongside Qwen Flash (qwen3.8-flash) on the same plain-text streaming prompt contract.\n• Enabled ASR semantic smoothing by default across all core modes to trim filler words and disfluencies, with a manual toggle in Settings.\n• Removed redundant content guardrails to reduce latency. Check names, dates, amounts, and responsibilities before sending.",
   "apk": {
-    "url": "https://responsay.com/android/releases/v0.12.0/Responsay-android-v0.12.0.apk",
-    "sha256": "8cbd36f47ded3265a90edb798b16ffd2adc4848230897e9f8396be291345fdd3",
-    "sizeBytes": 190453403
+    "url": "https://responsay.com/android/releases/v0.13.0/Responsay-android-v0.13.0.apk",
+    "sha256": "0f334e4a991c9d8924dd9efab8e499574069359f4579ccb3ba1f1f71e7f19180",
+    "sizeBytes": 190273179
   },
   "abiApks": {}
 }
