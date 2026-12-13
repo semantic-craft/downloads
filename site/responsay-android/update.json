@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "product": "responsay-android",
   "channel": "stable",
-  "versionCode": 16,
-  "versionName": "0.11.0",
+  "versionCode": 17,
+  "versionName": "0.12.0",
   "minSdk": 28,
-  "publishedAt": "2026-12-12T21:12:17Z",
+  "publishedAt": "2026-12-13T01:32:46Z",
   "mandatory": false,
-  "releaseNotes": "• 右上角的键盘图标可切回打字，再点可选全键或九宫格。空格键显示当前输入模式，语音面板提示下一步操作。切错输入法，长按桌面的「法言输入法」，点「切回法言」。\n• TalkBack 可以逐键输入、浏览候选词和选词。大字体下，拼音不再只显示上半截，听写和剪贴板操作也更容易看清。\n• 打字无需麦克风权限。开启语音时，授权或拒绝后都能回到原输入框。断网时，语音改写不会把口述指令写进原文。\n• 新用户默认使用「原样转写」。升级保留已选模式。上滑只切换本次听写，点按可设为常用。取消语音改写后仍保留常用模式。千问语音密钥仅在你开启「用千问密钥整理和翻译」后用于这两项 AI 服务，由千问另行计费。换密钥后需重新开启。",
-  "releaseNotesEn": "• Tap the keyboard icon to type. Tap it again to choose a layout. To switch back to Responsay, long-press 法言输入法 on the home screen and tap 切回法言.\n• Use TalkBack to type and choose candidates. Pinyin stays legible at larger text sizes, along with dictation controls and clipboard actions.\n• Type without microphone access. When you grant or decline access from the keyboard, you return to your text. Losing your connection during a voice edit no longer replaces the selection with your spoken command.\n• New installs start in transcription mode. Updates keep your saved choice. Swipe up for one recording or tap a mode to keep it. Cancelling a voice edit preserves your choice. Using a Qwen speech key for AI cleanup and translation requires a separate opt-in. Qwen charges for these requests. Replacing the key turns this option off.",
+  "releaseNotes": "• 话已想好，选「原样转写」，保留语音识别给出的顺序和标点。\n• 边想边说，选「AI 整理」。中途说到别的事，后来又补了条件，AI 会把同一件事的内容放到一起。\n• 想用英语发消息，选「地道英文」。用你习惯的语言说，千问会按同一场合下自然的美式英语来写。\n• 法言云语音和自填千问密钥现在使用相同的整理和英文提示。使用个人密钥时，需要打开「用千问密钥整理和翻译」，文字处理由千问另行计费。发送前请核对时间、金额和分工。",
+  "releaseNotesEn": "• Transcribe when you already know how to say it. Keep the word order and punctuation from speech recognition.\n• Organize with AI while you think out loud. If you switch topics and come back to add a condition, AI brings those details together.\n• For natural American English, speak in the language you’re comfortable with. Qwen writes the message as an American would say it in the same situation.\n• Managed cloud and personal Qwen keys now use the same editing and English prompts. Using your speech key for editing and translation is opt-in. Qwen bills separately for text processing. Check dates, amounts and responsibilities before sending.",
   "apk": {
-    "url": "https://responsay.com/android/releases/v0.11.0/Responsay-android-v0.11.0.apk",
-    "sha256": "c31a37dd174f91c1bc949b7e6aaa2b6a2e39b9b3526d9a0f8663e5c24736fdc1",
-    "sizeBytes": 190420635
+    "url": "https://responsay.com/android/releases/v0.12.0/Responsay-android-v0.12.0.apk",
+    "sha256": "8cbd36f47ded3265a90edb798b16ffd2adc4848230897e9f8396be291345fdd3",
+    "sizeBytes": 190453403
   },
   "abiApks": {}
 }
