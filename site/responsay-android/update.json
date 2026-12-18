@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "product": "responsay-android",
   "channel": "stable",
-  "versionCode": 18,
-  "versionName": "0.13.0",
+  "versionCode": 19,
+  "versionName": "0.14.0",
   "minSdk": 28,
-  "publishedAt": "2026-12-13T23:21:41Z",
+  "publishedAt": "2026-12-18T16:02:31Z",
   "mandatory": false,
-  "releaseNotes": "• 核心语音提示词已与 macOS、iOS 端统一，覆盖原样转写、AI 整理、地道翻译、语音写作与选文改写。\n• 新增豆包 2.1 Lite（doubao-seed-2-1-lite-260915）文字模型预设，与千问 Flash（qwen3.8-flash）共享同一套流式纯文本输出规则。\n• 所有核心语音模式默认开启语义顺滑，减少口语填充词与重复停顿，可在设置中手动关闭。\n• 移除冗余的内容拦截与二次改写门禁，降低出字延迟。发送前仍请核对人名、时间、金额与分工。",
-  "releaseNotesEn": "• Unified core voice prompts with macOS and iOS across Transcribe, AI Organize, Idiomatic Translation, Voice Writing, and Selection Rewrite.\n• Added the Doubao Seed 2.1 Lite (doubao-seed-2-1-lite-260915) preset alongside Qwen Flash (qwen3.8-flash) on the same plain-text streaming prompt contract.\n• Enabled ASR semantic smoothing by default across all core modes to trim filler words and disfluencies, with a manual toggle in Settings.\n• Removed redundant content guardrails to reduce latency. Check names, dates, amounts, and responsibilities before sending.",
+  "releaseNotes": "• 豆包文本模型默认升级至 Doubao Seed 2.2 Turbo（doubao-seed-2-2-turbo-261215），新增 Seed 2.1 Lite（doubao-seed-2-1-lite-260915）预设，并自动保留既有 Lite / Mini / 自定义接入点选择\n• 对齐火山方舟官方线协议（2.2 Turbo 锁定采样参数自动省略与思考档位控制）",
+  "releaseNotesEn": "• Upgrade Doubao default LLM to Seed 2.2 Turbo (doubao-seed-2-2-turbo-261215), add Seed 2.1 Lite (doubao-seed-2-1-lite-260915) preset, and preserve explicit user selections\n• Align Volcengine Ark official wire protocol across native and custom endpoints",
   "apk": {
-    "url": "https://responsay.com/android/releases/v0.13.0/Responsay-android-v0.13.0.apk",
-    "sha256": "0f334e4a991c9d8924dd9efab8e499574069359f4579ccb3ba1f1f71e7f19180",
-    "sizeBytes": 190273179
+    "url": "https://responsay.com/android/releases/v0.14.0/Responsay-android-v0.14.0.apk",
+    "sha256": "7790905ba81c6d7b526d820049ed3ca4311f1c21c24e31dcc4720ff05041d0a0",
+    "sizeBytes": 190388263
   },
   "abiApks": {}
 }
