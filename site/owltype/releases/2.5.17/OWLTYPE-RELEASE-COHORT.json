@@ -1,0 +1,56 @@
+{
+  "artifacts": {
+    "app": {
+      "base": "outputRoot",
+      "path": "Build/Products/Release/Owltype.app",
+      "sha256": "34d633a9839da9f0953e7c4edddfe6833107dc1c00252e3727c2ff2e1aab0abe",
+      "state": "stapled"
+    },
+    "dmg": {
+      "base": "repository",
+      "path": "package/Owltype-2.5.17.dmg",
+      "sha256": "22f8777b411cca705181f6ec5464ca22f1f30ca851a9d67a39a59906d65cf91a",
+      "state": "stapled"
+    },
+    "installer-pkg": {
+      "base": "repository",
+      "path": "package/Owltype.pkg",
+      "sha256": "433d6b52c5c3546f5478452784f5e23a39f0d4c848b86a4e0560119659fc97ef",
+      "state": "stapled"
+    },
+    "update-pkg": {
+      "base": "repository",
+      "path": "package/Owltype-update.pkg",
+      "sha256": "601af68218b52ac3ad68f1287b36054f5196cbf91a85804e8dabf33517f40939",
+      "state": "stapled"
+    }
+  },
+  "buildAppSha256": "336f695aa3c50d0c878a48efffb5dd06512691f8303114c3552ed4c9a579861e",
+  "buildVersion": "2.5.17",
+  "cohortId": "45ce4f472c3e35512adc3f35d1016bf52fe2a94953ad7028e912877fb8c00590",
+  "inventorySha256": "9df6c9ff94fd6ba40fe2896f78cd63caf62febd74ed59454bbd22ad337d7ee7a",
+  "outputRootSha256": "72ff2bdeedf346a6a6037a7437cacff6da93f0fa10dedb0de4e46916260fa546",
+  "outputs": {
+    "appcast": {
+      "base": "repository",
+      "path": "package/appcast.xml",
+      "sha256": "f6728486359e53cfdc57c7e8568f71fd0c177c4da674ed5f885f02362f7e57c7"
+    },
+    "source-archive": {
+      "base": "outputRoot",
+      "path": "release/Owltype-macOS-2.5.17-source.tar.gz",
+      "sha256": "bd8b1af090ed49b9b6f60be6f1e60cd0de817e03c337a3bfbf981c3df53137de"
+    }
+  },
+  "revision": "3e6dd87d7b0aa6000db5ada08eaf093fab3f40e8",
+  "schemaVersion": 4,
+  "seedSha256": "0b373d2dc69ec605ee9c88722e433867f5b65e2c9e4a67c550ff211d33f69e1b",
+  "sourceSha256": "883f8d14b25181bd025688c84807afa5209bba0afcbe20468605fcaf065f802f",
+  "sparkleFeedMode": "successor",
+  "sparkleSigningPublicKey": "AyX1IlXNOqRparvq+MKIsNOPRdq8qoB+nZH6JavAlQM=",
+  "status": "complete",
+  "submodules": {
+    "Sparkle": "41847a58cdef7506b257591fcca6f9495df591d4"
+  },
+  "version": "2.5.17"
+}
