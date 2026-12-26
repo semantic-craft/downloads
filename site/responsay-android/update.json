@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "product": "responsay-android",
   "channel": "stable",
-  "versionCode": 19,
-  "versionName": "0.14.0",
+  "versionCode": 20,
+  "versionName": "0.15.0",
   "minSdk": 28,
-  "publishedAt": "2026-12-18T16:02:31Z",
+  "publishedAt": "2026-12-26T15:37:48Z",
   "mandatory": false,
-  "releaseNotes": "• 豆包文本模型默认升级至 Doubao Seed 2.2 Turbo（doubao-seed-2-2-turbo-261215），新增 Seed 2.1 Lite（doubao-seed-2-1-lite-260915）预设，并自动保留既有 Lite / Mini / 自定义接入点选择\n• 对齐火山方舟官方线协议（2.2 Turbo 锁定采样参数自动省略与思考档位控制）",
-  "releaseNotesEn": "• Upgrade Doubao default LLM to Seed 2.2 Turbo (doubao-seed-2-2-turbo-261215), add Seed 2.1 Lite (doubao-seed-2-1-lite-260915) preset, and preserve explicit user selections\n• Align Volcengine Ark official wire protocol across native and custom endpoints",
+  "releaseNotes": "• 全拼连打升级。26 键拼音可在本地识别长句，结合按键落点处理邻键和漏键。空格上屏后，在支持的 Android 12 及以上输入框中，10 秒内短按退格可恢复原拼音。\n• 短暂收起再打开键盘时保留正在输入的拼音和候选，减少误上屏和误切换。此版本已移除九键拼音。\n• 本地语音词典可学习纠正后的词语和常见别名。",
+  "releaseNotesEn": "• Type full Pinyin sentences offline on the 26-key layout. Touch position helps with nearby keys and missing letters. In supported editors on Android 12 or later, tap Backspace within 10 seconds of committing a sentence with Space to restore the original Pinyin.\n• Briefly hiding the keyboard preserves Pinyin and candidates. This release reduces accidental submissions and layout switches and removes nine-key Pinyin.\n• The local voice dictionary learns corrected terms and aliases.",
   "apk": {
-    "url": "https://responsay.com/android/releases/v0.14.0/Responsay-android-v0.14.0.apk",
-    "sha256": "7790905ba81c6d7b526d820049ed3ca4311f1c21c24e31dcc4720ff05041d0a0",
-    "sizeBytes": 190388263
+    "url": "https://responsay.com/android/releases/v0.15.0/Responsay-android-v0.15.0.apk",
+    "sha256": "fffaa211e3366e1fc5298ad9de587797020783ce593cec6bbea3d1e50f1da067",
+    "sizeBytes": 185346870
   },
   "abiApks": {}
 }
